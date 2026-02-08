@@ -5,5 +5,6 @@ Learnings: Gained hands-on experience with Linux environment and development wor
 Future Goals:
   1. Contribute to open source regularly
   2. Explore AI image/video generation and advanced systems
-  3. Master Linux, advanced system-level development and actively contribute to the Linux ecosystem
+  3. Master Linux, advanced system-level development and actively contribute to the Linux ecosystem   
+
 Exprience with Bootcamp: Excellent
